@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yamaha RX100 Showroom</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111;
+    border-bottom: 2px solid #e60000;
+}
+
+.logo {
+    color: red;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+    background: radial-gradient(circle, #353535, #080808 70%);
+}
+
+.hero-content {
+    max-width: 450px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: red;
+    text-shadow: 0 0 20px red;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.bike-img {
+    width: 480px;
+    max-width: 100%;
+    border-radius: 20px;
+    filter: drop-shadow(0 0 25px red);
+    transition: 0.5s;
+    animation: float 3s infinite ease-in-out;
+}
+
+.bike-img:hover {
+    transform: scale(1.08) rotateY(10deg);
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+    color: red;
+    transform: scale(1.08);
+}
+
+.section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    color: red;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #191919;
+    padding: 35px 20px;
+    border: 1px solid #444;
+    border-radius: 15px;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px #000;
+}
+
+.card:hover {
+    transform: translateY(-12px) rotateX(5deg);
+    border-color: red;
+    box-shadow: 0 0 20px red;
+}
+
+.card h3 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.customize {
+    background: #151515;
+}
+
+input, select {
+    padding: 13px;
+    margin: 10px;
+    width: 250px;
+    max-width: 90%;
+    background: #252525;
+    color: white;
+    border: 1px solid red;
+    border-radius: 8px;
+}
+
+footer {
+    background: #111;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">YAMAHA RX100</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#customize">Customize</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>RX100</h1>
+        <h2>THE LEGEND IS BACK</h2>
+
+        <p>
+        Experience the legendary Yamaha RX100.
+        Classic design, iconic style and timeless
+        motorcycle passion.
+        </p>
+
+        <a href="#features" class="btn">Explore Bike</a>
+    </div>
+
+    <img class="bike-img"
+    src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=900"
+    alt="Motorcycle">
+</section>
+
+<section class="section" id="features">
+
+    <h2>BIKE SPECIFICATIONS</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>ENGINE</h3>
+            <p>98cc<br>Classic RX100 model</p>
+        </div>
+
+        <div class="card">
+            <h3>DESIGN</h3>
+            <p>Vintage<br>Classic styling</p>
+        </div>
+
+        <div class="card">
+            <h3>MODEL</h3>
+            <p>Yamaha RX100<br>Legendary motorcycle</p>
+        </div>
+
+        <div class="card">
+            <h3>MILEAGE</h3>
+            <p>Varies by bike condition<br>and riding style</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section customize" id="customize">
+
+    <h2>CUSTOMIZE YOUR RX100</h2>
+
+    <p>Choose your favourite bike colour</p>
+
+    <select id="bikeColor" onchange="changeColor()">
+        <option value="red">Red</option>
+        <option value="black">Black</option>
+        <option value="blue">Blue</option>
+        <option value="silver">Silver</option>
+    </select>
+
+    <br>
+
+    <p>Enter your preferred mileage display (km/l)</p>
+
+    <input type="number" id="mileage"
+    placeholder="Enter mileage">
+
+    <br>
+
+    <button class="btn" onclick="showDetails()">
+        Apply Customization
+    </button>
+
+    <h3 id="result" style="margin-top:25px;color:red;"></h3>
+
+</section>
+
+<section class="section" id="contact">
+
+    <h2>VISIT OUR SHOWROOM</h2>
+
+    <p>Welcome to Yamaha RX100 Showroom</p>
+
+    <p>Experience the legend today!</p>
+
+    <a href="mailto:showroom@example.com" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Yamaha RX100 Showroom | Designed by SUBRITH S</p>
+</footer>
+
+<script>
+
+function changeColor() {
+    let color = document.getElementById("bikeColor").value;
+
+    document.querySelector(".hero").style.borderBottom =
+    "5px solid " + color;
+}
+
+function showDetails() {
+    let mileage = document.getElementById("mileage").value;
+    let color = document.getElementById("bikeColor").value;
+
+    if(mileage === "" || Number(mileage) <= 0) {
+        alert("Please enter a valid mileage!");
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+    "Your RX100 Color: " + color.toUpperCase() +
+    "<br>Custom Mileage Display: " + mileage + " KM/L";
+}
+
+</script>
+
+</body>
+</html>
